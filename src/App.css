@@ -1,0 +1,356 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f9fafb;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#root {
+    display: flex;
+}
+
+/* =========================
+   LAYOUT / UTILITÁRIOS
+========================= */
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.bg-gray-50 {
+  background-color: #f9fafb;
+}
+
+.bg-white {
+  background-color: #ffffff;
+}
+
+.max-w-6xl {
+  max-width: 72rem;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.p-6 {
+  padding: 1.5rem;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.mt-6 {
+  margin-top: 1.5rem;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.rounded-2xl {
+  border-radius: 1rem;
+}
+
+.shadow-sm {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================
+   GRID
+========================= */
+.grid {
+  display: grid;
+}
+
+.gap-6 {
+  gap: 1.5rem;
+}
+
+.md\:grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.md\:col-span-1 {
+  grid-column: span 1;
+}
+
+.md\:col-span-2 {
+  grid-column: span 2;
+}
+
+/* =========================
+   TIPOGRAFIA
+========================= */
+.text-3xl {
+  font-size: 1.875rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+}
+
+.text-gray-500 {
+  color: #111827;
+}
+
+.text-gray-600 {
+  color: #111827;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+/* =========================
+   FORMULÁRIOS
+========================= */
+label {
+  font-weight: 500;
+}
+
+.input {
+  width: 100%;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  background-color: #ffffff;
+  font-size: 0.875rem;
+  color: #111827;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+textarea.input {
+  resize: vertical;
+}
+
+.space-y-1 > * + * {
+  margin-top: 0.25rem;
+}
+
+.space-y-3 > * + * {
+  margin-top: 0.75rem;
+}
+
+.mt-1 {
+  margin-top: 0.25rem;
+}
+
+.mt-2 {
+  margin-top: 0.5rem;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+.btn {
+  background-color: #111827;
+  color: #ffffff;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #1f2937;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-ghost {
+  background-color: transparent;
+  border: 1px solid #e5e7eb;
+  color: #111827;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.btn-ghost:hover {
+  background-color: #f3f4f6;
+}
+
+/* =========================
+   FLEX
+========================= */
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-2 {
+  gap: 0.5rem;
+}
+
+.gap-3 {
+  gap: 0.75rem;
+}
+
+/* =========================
+   TABELA
+========================= */
+.overflow-x-auto {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table th,
+table td {
+  padding: 0.5rem;
+  vertical-align: top;
+}
+
+table thead tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 640px) {
+  .p-6 {
+    padding: 0.75rem;
+  }
+
+  .p-4 {
+    padding: 0.75rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .gap-6 {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .input {
+    padding: 0.7rem;
+    font-size: 1rem;
+  }
+
+  .btn,
+  .btn-primary,
+  .btn-ghost {
+    padding: 0.65rem 0.9rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 768px) {
+  table thead {
+    display: none;
+  }
+
+  table,
+  table tbody,
+  table tr,
+  table td {
+    display: block;
+    width: 100%;
+  }
+
+  table tr {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  table td {
+    border: none;
+    padding: 0.25rem 0;
+    font-size: 0.875rem;
+  }
+
+  table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    display: block;
+    color: #374151;
+    margin-bottom: 0.15rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .flex {
+    flex-wrap: wrap;
+  }
+
+  .flex > * {
+    width: 100%;
+  }
+
+  .flex > button {
+    width: 100%;
+  }
+}
